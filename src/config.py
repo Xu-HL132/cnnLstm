@@ -14,14 +14,14 @@ DIAG_FILE_PATH = os.path.join(BASE_DATA_DIR, 'patient_diagnosis.csv')
 WEIGHTS_DIR = os.path.join(ROOT_DIR, 'weights')
 
 # 音频参数
-SAMPLE_RATE = 4000
-DURATION = 5
-INPUT_LEN = SAMPLE_RATE * DURATION  # 20000
+SAMPLE_RATE = 4000   # 所有音频统一重采样到 4kHz
+DURATION = 5         # 每个样本固定 5 秒
+INPUT_LEN = SAMPLE_RATE * DURATION  # 每个 segment 固定长度 20000 点
 
 # 训练参数
-BATCH_SIZE = 16        # 从64降低到16，解决OOM
+BATCH_SIZE = 16        # 从64降低到16，解决OOM（内存溢出）
 EPOCHS = 50
-LEARNING_RATE = 0.001
+LEARNING_RATE = 0.001    # 学习率
 NUM_CLASSES = 4
 
 # 类别映射
