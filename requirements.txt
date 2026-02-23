@@ -1,0 +1,8 @@
+torch>=1.7.0
+numpy
+pandas
+scipy
+librosa
+PyWavelets
+scikit-learn
+tqdm
